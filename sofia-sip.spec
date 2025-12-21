@@ -12,6 +12,8 @@ License:	LGPLv2+
 Url:		https://sofia-sip.sourceforge.net/
 Group:		Networking/Instant messaging
 Source0:        https://github.com/freeswitch/%{name}/archive/refs/tags/v%{version}/%{name}-%{version}.tar.gz
+BuildRequires:	libtool-base
+BuildRequires:	slibtool
 BuildRequires:	pkgconfig(glib-2.0)
 BuildRequires:	pkgconfig(openssl)
 BuildRequires:	pkgconfig
