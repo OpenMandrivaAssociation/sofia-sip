@@ -12,6 +12,7 @@ License:	LGPLv2+
 Url:		https://sofia-sip.sourceforge.net/
 Group:		Networking/Instant messaging
 Source0:        https://github.com/freeswitch/%{name}/archive/refs/tags/v%{version}/%{name}-%{version}.tar.gz
+Patch0:		sofia-sip-1.13.17-openssl4.patch
 BuildRequires:	libtool-base
 BuildRequires:	slibtool
 BuildRequires:	pkgconfig(glib-2.0)
