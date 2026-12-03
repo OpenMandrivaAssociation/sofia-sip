@@ -15,6 +15,7 @@ Source0:        https://github.com/freeswitch/%{name}/archive/refs/tags/v%{versi
 Patch0:		sofia-sip-1.13.17-openssl4.patch
 BuildRequires:	libtool-base
 BuildRequires:	slibtool
+BuildRequires:	make
 BuildRequires:	pkgconfig(glib-2.0)
 BuildRequires:	pkgconfig(openssl)
 BuildRequires:	pkgconfig
